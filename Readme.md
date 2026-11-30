@@ -138,6 +138,8 @@ No modifiques el script ni introduzcas datos manualmente. Ejecútalo una
 única vez sobre una base de datos sin los datos del examen. Se cargarán
 3 lugares, 4 organizadores, 8 actividades y 4 fichas.
 
+Configura el proyecto para que se puedan ver los datos en el apartado admin del proyecto.
+
 # 4. Consultas ORM (3 puntos)
 
 Completa la función consultas() de eventos/views.py. Sustituye el valor
@@ -158,7 +160,6 @@ por nombre.
 Obtén las actividades no canceladas con precio entre 5 y 10 euros, ambos
 incluidos, ordenadas por fecha ascendente.
 
-# 4. Consultas ORM (continuación)
 
 ## C04. Actividades en Plaza Mayor
 
@@ -223,7 +224,7 @@ incluidas las canceladas, ordenados alfabéticamente.
 # 5. Comprobación del funcionamiento
 
 Inicia el servidor de desarrollo y accede a
-http://127.0.0.1:8000/consultas/. Comprueba que se muestran
+http://127.0.0.1:8000/. Comprueba que se muestran
 correctamente los resultados y que no se producen errores. No modifiques
 la plantilla HTML.
 
@@ -238,8 +239,10 @@ objetos, filtros, ordenación, agregaciones y anotaciones.
 # 7. Entrega
 
 Entrega un archivo ZIP denominado Apellidos_Nombre_UT4.zip mediante la
-plataforma indicada. Incluye los modelos, migraciones y consultas.
-Excluye .venv, \_\_pycache\_\_ y db.sqlite3.
+plataforma Google Classroom del módulo que contenga todo el proyecto.
+Excluye .venv, \_\_pycache\_\_ ...
+
+Debes incluir también una captura de pantalla con el resultado de la web de consultas en el que se vean tus soluciones.
 
 Antes de entregar, comprueba tu nombre en views.py, los cuatro modelos,
 las migraciones, la carga de datos, las diez consultas, su visualización
@@ -259,5 +262,5 @@ y el envío del cuestionario.
 | Cuestionario                                       | 3,00       |
 | TOTAL                                              | 10,00      |
 
-Tiempo orientativo: modelos 30 min; migraciones y carga 10 min;
-consultas 30 min; cuestionario 15 min; comprobación y entrega 5 min.
+Tiempo orientativo: modelos 30 min; migraciones y carga 5 min;
+consultas 35 min; cuestionario 15 min; comprobación y entrega 5 min.
