@@ -252,12 +252,7 @@ y el envío del cuestionario.
 
 | **Apartado**                                       | **Puntos** |
 |----------------------------------------------------|------------|
-| Modelos y campos                                   | 1,50       |
-| Relación ForeignKey                                | 0,50       |
-| Relación OneToOneField                             | 0,50       |
-| Relación ManyToManyField                           | 0,50       |
-| Restricciones, relaciones inversas y \_\_str\_\_() | 0,50       |
-| Migraciones                                        | 0,50       |
+| Modelos, relaciones, restricciones, str, admin...  | 4,00       |
 | Consultas ORM                                      | 3,00       |
 | Cuestionario                                       | 3,00       |
 | TOTAL                                              | 10,00      |
